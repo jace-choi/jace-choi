@@ -33,9 +33,3 @@ Hi! I'm Joon, a business student who codes. Nice to meet you 👋
   <img src="https://streak-stats.demolab.com/?user=joony06" height="170" alt="streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joony06&layout=compact" height="170" alt="top languages" />
 </p>
-
-### 🐍 Contributions
-
-![snake](https://raw.githubusercontent.com/joony06/joony06/output/snake.svg)
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0d1117&height=120&section=footer)
