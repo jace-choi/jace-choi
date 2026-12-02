@@ -7,7 +7,7 @@
 Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,python,java,git,github" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,python,java,git,github" alt="skills" />
 </p>
 
 ### 🎓 Education & Roles
