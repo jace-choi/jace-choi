@@ -31,5 +31,5 @@ Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=joony06" height="170" alt="streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joony06&layout=compact" height="170" alt="top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=joony06&layout=compact" height="170" alt="top languages" />
 </p>
