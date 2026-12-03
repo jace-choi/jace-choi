@@ -5,9 +5,8 @@
 </p>
 
 Hi! I'm Joon, a business student who codes. Nice to meet you 👋
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,tailwind,py,kali,linux,git,github,vscode" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,java,py,php,react,nextjs,nodejs,mysql,firebase,supabase,vercel,git,github,kali,linux,ubuntu,figma,notion,obsidian,ps,pr&perline=11" alt="skills" />
 </p>
 
 ### 🎓 Education & Roles
