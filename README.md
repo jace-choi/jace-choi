@@ -29,5 +29,5 @@ Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 ### 📊 Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=joony06&layout=compact" height="170" alt="top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=joony06&layout=compact" height="170" alt="top languages" hide=php,scss />
 </p>
