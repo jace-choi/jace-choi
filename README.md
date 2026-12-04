@@ -6,7 +6,9 @@
 
 Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,java,py,php,react,nextjs,nodejs,mysql,firebase,supabase,vercel,git,github,kali,linux,ubuntu,figma,notion,obsidian,ps,pr&perline=11" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,php" alt="languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,mysql,supabase,firebase" alt="web" /><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,kali,linux" alt="tools" />
 </p>
 
 ### 🎓 Education & Roles
