@@ -12,7 +12,7 @@ Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 ### 🎓 Education & Roles
 
 - **Sungkyunkwan University (SKKU)** — Global Business Administration
-  - GBA Student Council (17th, 18th) · Director of Administration and Welfare
+  - GBA Student Council (17th, 18th) · Director of Administration and Welfare / Head of Finance & Tech
 - **Hanil High School**
   - Student Council (36th) · Head of Information
 
@@ -30,8 +30,8 @@ Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=joony06&layout=compact&theme=github_dark&hide_border=true&hide=php,scss" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=joony06&layout=compact&hide=php,scss" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=joony06&layout=compact&hide=php,scss" height="170" alt="top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=jace-choi&layout=compact&theme=github_dark&hide_border=true&hide=php,scss" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=jace-choi&layout=compact&hide=php,scss" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jace-choi&layout=compact&hide=php,scss" height="170" alt="top languages" />
   </picture>
 </p>
