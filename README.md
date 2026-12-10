@@ -18,7 +18,7 @@ Hi! I'm Joon, a business student who codes. Nice to meet you 👋
 
 ### 💡 Interests
 
-`infosec` · `startups` · `hardware`
+`infosec` · `startups` · `hardware` · `software`
 
 ### 🔭 Currently
 
